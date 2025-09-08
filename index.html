@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Regalo para ti</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body class="show-intro">
+    <!-- Pantalla principal / Intro -->
+
+    <div id="stars"></div>
+
+    <section id="intro" class="intro" aria-label="Introducción">
+      <div class="intro-inner">
+      
+<h1 class="intro-title">
+  <span class="emoji">👑</span>
+  <span class="title-text">YUN</span>
+  <span class="emoji">👑</span>
+</h1>
+
+
+    <div class="intro-lines">
+      <p>Quise hacerte algo diferente y significativo. 🙌</p>
+      <p>Hice para ti una serie de preguntas sencillas. 🧐</p>
+      <p>Elige una respuesta y comprueba si estás en lo correcto. 💯</p>
+      <p>Si logras llegar al final, una sorpresa te estará esperando. 🎁</p>
+
+        <div class="intro-controls">
+          <!-- Botón Comenzar oculto al inicio -->
+          <button id="startBtn" class="btn-large" hidden>Comenzar</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contenedor principal del quiz -->
+    <div id="app" class="container">
+      <header class="app-header">
+        <h1>Regalo para ti</h1>
+        <p class="subtitle">Un pequeño juego</p>
+      </header>
+
+      <div id="question-card" class="card">
+        <img class="hero" src="/img/default.gif" alt="Ilustración" />
+        <h2 id="question-text">Aquí irá la pregunta</h2>
+        <div id="options" class="options"></div>
+        <div id="feedback" class="feedback"></div>
+        <div class="controls">
+          <button id="retry" class="secondary" hidden>Reintentar</button>
+          <button id="next" disabled>Siguiente</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pantalla final (oculta al inicio) -->
+<section id="final-screen" class="final hide" aria-label="Regalo final">
+  <div class="final-bg" aria-hidden="true"></div>
+
+  <div class="final-card">
+    <h2 class="final-title">¡Lo lograste! YUN ✨</h2>
+    <p class="final-sub">Llegaste al final del juego. Tengo algo para ti…</p>
+
+    <button id="revealGift" class="btn-final">Revelar regalo</button>
+
+    <div id="giftCode" class="gift-code" aria-live="polite" data-code="5RP7 GM89 KT3D 4DFV-⭐">••••••••••</div>
+
+    <div class="audio-wrap">
+      <label for="audioNote">Escuchar con atención</label>
+      <!-- Pon tu audio en /public/audio/nota.mp3 -->
+      <audio id="audioNote" src="/audio/4y.mp4" controls preload="metadata"></audio>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Capa de efectos visuales -->
+    <div id="fx-layer" aria-hidden="true"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
